@@ -34,6 +34,7 @@ The first animation shows the behavior of the sine function, the second one the 
 </video>
 
 <br />
+
 ## Cosine
 
 <video>
@@ -42,6 +43,7 @@ The first animation shows the behavior of the sine function, the second one the 
 </video>
 
 <br />
+
 ## Sine and Cosine
 
 <video>
