@@ -25,6 +25,7 @@ The following animation was created using `manim`, a Python package to create in
 The first animation shows the behavior of the sine function, the second one the cosine, and the third one both the sine and the cosine at the same time.
 
 <br />
+
 ## Sine
 
 <video>
