@@ -24,23 +24,26 @@ The following animation was created using `manim`, a Python package to create in
 
 The first animation shows the behavior of the sine function, the second one the cosine, and the third one both the sine and the cosine at the same time.
 
+<br />
 ## Sine
 
-<video width="640" height="360" controls>
+<video>
   <source src="/img/SineCurveUnitCircle.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
+<br />
 ## Cosine
 
-<video width="640" height="360" controls>
+<video>
   <source src="/img/CosineCurveUnitCircle.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
+<br />
 ## Sine and Cosine
 
-<video width="640" height="360" controls>
+<video>
   <source src="/img/SineCosineCurveUnitCircle.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
