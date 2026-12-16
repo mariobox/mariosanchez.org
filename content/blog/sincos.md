@@ -27,26 +27,29 @@ The first animation shows the behavior of the sine function, the second one the 
 <br />
 
 ## Sine
-
+<p>
 <video controls>
   <source src="/img/SineCurveUnitCircle.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
+</p>
 
 <br />
 
 ## Cosine
-
+<p>
 <video controls>
   <source src="/img/CosineCurveUnitCircle.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
+</p>
 
 <br />
 
 ## Sine and Cosine
-
+<p>
 <video controls>
   <source src="/img/SineCosineCurveUnitCircle.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
+</p>
